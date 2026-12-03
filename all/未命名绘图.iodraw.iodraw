@@ -17,10 +17,10 @@
           <mxGeometry x="80" y="310" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="rUUkUjFjET10g69vL6B5-5" value="多头" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="420" y="280" width="170" height="70" as="geometry" />
+          <mxGeometry x="415" y="300" width="170" height="70" as="geometry" />
         </mxCell>
         <mxCell id="rUUkUjFjET10g69vL6B5-6" value="优化器" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="440" y="430" width="120" height="60" as="geometry" />
+          <mxGeometry x="430" y="440" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
